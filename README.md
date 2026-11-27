@@ -14,6 +14,7 @@ Preuzmite repozitorij ili ga klonirajte, a zatim otvorite `index.html` u pregled
 - `hvala.html` — objašnjenje demonstracije obrasca.
 - `style.css` — oblikovanje i prilagodba različitim širinama ekrana.
 - `slike/` — banner, poster i snimke igre.
+- `slike/favicon.svg` i `slike/favicon.png` — ikona web-stranice.
 - `IZVORI_SLIKA.md` — izvorne poveznice za slikovne materijale.
 - [UPUTE_AI.md](UPUTE_AI.md) — potpuna studentska uputa s tri prompta, koracima izrade i završnom provjerom.
 
@@ -30,3 +31,5 @@ Kontaktni obrazac provjerava unos u pregledniku i otvara završnu demonstracijsk
 Referentni sadržaj i snimke igre: [LEGO Harry Potter Collection — WB Games](https://warnerbrosgames.com/game/LEGO-harry-potter-collection). Banner je dostavljeni promotivni materijal. Pojedinačni izvori navedeni su u [IZVORI_SLIKA.md](IZVORI_SLIKA.md).
 
 Neslužbeni studentski projekt. LEGO i Harry Potter pripadaju svojim nositeljima prava.
+
+Izradio: **Alen Šimec, PhD**, uz pomoć AI-ja. Primjer za studente.

@@ -34,6 +34,8 @@ lego-harry-potter/
 ├── hvala.html
 ├── style.css
 └── slike/
+    ├── favicon.svg
+    ├── favicon.png
     ├── banner.webp
     ├── naslov-igre.png
     ├── prizor-1.webp
@@ -53,7 +55,9 @@ Ti si mentor za HTML i CSS. Izradi HTML strukturu početne stranice studentskog 
 
 Koristi samo HTML5. U ovom koraku ne piši CSS ni JavaScript. Bez frameworka, biblioteka, CDN-a i instalacije paketa. Vrati cijeli index.html u jednom bloku koda. Nemoj izostavljati dijelove datoteke.
 
-Korijenski html ima lang="hr". U head uključi UTF-8, viewport, opis stranice, naslov Početna | LEGO Harry Potter i poveznicu na budući style.css. U body koristi header, nav s ul/li, main, section, article, figure/figcaption i footer. Jedan h1 po stranici i logični h2/h3 podnaslovi. Dodaj poveznicu za preskakanje na glavni sadržaj.
+Korijenski html ima lang="hr". U head uključi UTF-8, viewport, opis stranice, naslov Početna | LEGO Harry Potter i poveznicu na budući style.css. Dodaj favicon slike/favicon.svg te PNG alternativu slike/favicon.png (32 x 32 px). U body koristi header, nav s ul/li, main, section, article, figure/figcaption i footer. Jedan h1 po stranici i logični h2/h3 podnaslovi. Dodaj poveznicu za preskakanje na glavni sadržaj.
+
+U podnožju obavezno navedi: Izradio: Alen Šimec, PhD, uz pomoć AI-ja. Primjer za studente.
 
 Složi početnu stranicu ovim redom: zaglavlje i navigacija; cijeli banner; uvodni tekst i dvije poveznice; sekcija O kolekciji s dvije kartice; pregled galerije s dvama prizorima; završni poziv na kontakt; podnožje. Banner slike/banner.webp ima dimenzije 1667 x 821. Sve snimke prizor-1.webp do prizor-4.webp imaju dimenzije 1200 x 678. Opisi, naslovi, redoslijed i odredišta poveznica navedeni su niže. Slike imaju smislene alt tekstove. Banner se ne generira ponovno. Koristi dostavljene slike iz lokalne mape slike.
 
@@ -150,6 +154,7 @@ PODNOŽJE
 LEGO Harry Potter.
 Čarobnjački svijet. Ispričan kockicama.
 Veze: Galerija, Kontakt, WB Games.
+Autorstvo: Izradio: Alen Šimec, PhD, uz pomoć AI-ja. Primjer za studente.
 Napomena: Neslužbeni studentski projekt iz HTML-a i CSS-a.
 Izvori: Banner: dostavljeni promotivni materijal. Snimke igre: WB Games. LEGO i Harry Potter pripadaju svojim nositeljima prava.
 
@@ -253,4 +258,4 @@ Predajte konačne HTML i CSS datoteke, vlastite promptove, snimke oba pokušaja 
 
 Opis kolekcije i četiri snimke igre preuzeti su sa [službene WB Games stranice](https://warnerbrosgames.com/game/LEGO-harry-potter-collection). Banner je dostavljeni promotivni materijal. Poster također potječe sa službene stranice. Izvorne poveznice nalaze se u [IZVORI_SLIKA.md](IZVORI_SLIKA.md).
 
-Ovo je neslužbeni studentski projekt za vježbu HTML-a i CSS-a. U podnožju zadržite oznaku projekta i izvore slika.
+Ovo je neslužbeni studentski projekt za vježbu HTML-a i CSS-a. U podnožju zadržite autorstvo, napomenu o uporabi AI-ja i izvore slika.
