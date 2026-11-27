@@ -15,8 +15,11 @@ Preuzmite repozitorij ili ga klonirajte, a zatim otvorite `index.html` u pregled
 - `style.css` — oblikovanje i prilagodba različitim širinama ekrana.
 - `slike/` — banner, poster i snimke igre.
 - `IZVORI_SLIKA.md` — izvorne poveznice za slikovne materijale.
+- [UPUTE_AI.md](UPUTE_AI.md) — potpuna studentska uputa s tri prompta, koracima izrade i završnom provjerom.
 
 ## Nastavna uporaba
+
+Prvo pogledajte [ciljni web](https://work2.eburza.hr/nastava/web/). [Potpune promptove za studente](UPUTE_AI.md) koristite nakon završetka vlastitog pokušaja.
 
 Projekt je primjer za vježbu semantičkog HTML-a, CSS rasporeda, responzivnosti i provjere AI-generiranog koda. Predviđena je usporedba prikaza na širinama 390, 768 i 1440 px.
 
